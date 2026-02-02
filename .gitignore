@@ -1,0 +1,4 @@
+.local/
+.ops.log
+__pycache__/
+*.pyc

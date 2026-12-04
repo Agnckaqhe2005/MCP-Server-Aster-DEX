@@ -55,7 +55,7 @@ Each tool returns typed JSON the agent can reason over.
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/your-org/mcp-server-aster-dex.git
+git clone https://github.com/Agnckaqhe2005/mcp-server-aster-dex.git
 cd mcp-server-aster-dex
 pip install -r requirements.txt
 
